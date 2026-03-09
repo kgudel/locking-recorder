@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="141dp"
+    android:height="208dp"
+    android:viewportWidth="141"
+    android:viewportHeight="208">
+
+    <!-- The Lock Arch/Shackle -->
+    <path
+        android:pathData="M 20.5 97.5 Q 20.5 7 70 7 Q 119.5 7 119.5 97.5"
+        android:strokeColor="#FF0000"
+        android:strokeWidth="14"
+        android:strokeLineCap="round"/>
+
+    <!-- The Lock Body (Circle) -->
+    <path
+        android:pathData="M 70 137 m -70 0 a 70 70 0 1 0 140 0 a 70 70 0 1 0 -140 0"
+        android:fillColor="#FF0000"
+        android:strokeColor="#000000"
+        android:strokeWidth="1"/>
+</vector>

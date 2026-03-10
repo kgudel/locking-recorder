@@ -1,4 +1,4 @@
-package com.example.locking_recorder
+package com.kgudel.locking_recorder
 
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,6 +19,6 @@ class InstrumentedTest {
     fun useAppContext() {
         // Context of the app under test.
         val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-        assertEquals("com.example.im_being_arrested", appContext.packageName)
+        assertEquals("com.kgudel.locking_recorder", appContext.packageName)
     }
 }
